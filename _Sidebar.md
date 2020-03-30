@@ -1,5 +1,5 @@
 Helpful links:
-- Home
+- [Home](https://github.com/NOAA-EDAB/seaside/wiki)
 - Resources
 
 How we work:
