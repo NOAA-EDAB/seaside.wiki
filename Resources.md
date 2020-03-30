@@ -1,0 +1,18 @@
+## Publications
+- [Our path to better science in less time](https://www.nature.com/articles/s41559-017-0160)
+- [Git minimum for effective project development](https://jtway.co/how-do-we-git-it-in-jetthoughts-a002b4dba223)
+
+## OpenScapes 
+- [slides](https://openscapes.github.io/series/index.html#day-in-person)
+
+## Youtube Videos
+### Open data science
+- [Data Science Seminar](https://www.youtube.com/watch?v=HjTLTiAWk1g&feature=youtu.be)(4:40 - 12:20ish)
+
+### Github
+- [Intro to GitHub](https://www.youtube.com/watch?v=w3jLJU7DT5E)
+- [What is git and github](https://www.youtube.com/watch?v=r50BKIFGCI0)
+- [Using issues](https://www.youtube.com/watch?v=TKJ4RdhyB5Y)
+- [Using projects](https://www.youtube.com/watch?v=wqOme7xsZvs&t=272s)
+- [Using wikis](https://www.youtube.com/watch?v=4B0XNThjO0E)
+- [ghpages](https://pages.github.com/)
