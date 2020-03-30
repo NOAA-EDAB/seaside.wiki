@@ -3,5 +3,5 @@ Helpful links:
 - [Resources](https://github.com/NOAA-EDAB/seaside/wiki/Resources)
 
 How we work:
-- github projects
+- [github projects](https://github.com/NOAA-EDAB/seaside/wiki/Projects)
 - [github issues](https://github.com/NOAA-EDAB/seaside/wiki/Issues)
