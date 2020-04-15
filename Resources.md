@@ -17,8 +17,9 @@
 - [Using wikis](https://www.youtube.com/watch?v=4B0XNThjO0E)
 - [ghpages](https://pages.github.com/)
 
-### Jira
+### Jira/Kanban
 
-- [Brief overview, 4 mins](https://www.youtube.com/watch?v=PQa3NFB_LRg)
-- [Extended overview, 22 mins](https://www.youtube.com/watch?v=TsG3OWTDAFY)
+- [What is a Kanban board] (https://www.youtube.com/watch?v=Bcid33tgq8A&t=47s)
+- [Brief Jira overview, 4 mins](https://www.youtube.com/watch?v=PQa3NFB_LRg)
+- [Extended Jira overview, 22 mins](https://www.youtube.com/watch?v=TsG3OWTDAFY)
 - [Git integration for Jira, 2.5 mins](https://www.youtube.com/watch?v=X26BPPOiLIg)
