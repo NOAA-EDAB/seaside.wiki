@@ -16,3 +16,9 @@
 - [Using projects](https://www.youtube.com/watch?v=wqOme7xsZvs&t=272s)
 - [Using wikis](https://www.youtube.com/watch?v=4B0XNThjO0E)
 - [ghpages](https://pages.github.com/)
+
+### Jira
+
+- [Brief overview, 4 mins](https://www.youtube.com/watch?v=PQa3NFB_LRg)
+- [Extended overview, 22 mins](https://www.youtube.com/watch?v=TsG3OWTDAFY)
+- [Git integration for Jira, 2.5 mins](https://www.youtube.com/watch?v=X26BPPOiLIg)
