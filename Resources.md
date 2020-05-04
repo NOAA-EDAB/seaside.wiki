@@ -1,6 +1,8 @@
 ## Publications
 - [Our path to better science in less time](https://www.nature.com/articles/s41559-017-0160)
 - [Git minimum for effective project development](https://jtway.co/how-do-we-git-it-in-jetthoughts-a002b4dba223)
+- [Advanced R](http://adv-r.had.co.nz/) - Hadley Wickham
+- [R for Data Science](https://r4ds.had.co.nz/) - Hadley Wickham
 
 ## OpenScapes 
 - [slides](https://openscapes.github.io/series/index.html#day-in-person)
