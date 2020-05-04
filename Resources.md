@@ -10,6 +10,10 @@
 - [mardown](https://www.markdownguide.org/cheat-sheet/) - A quick reference 
 
 
+## Packages in R
+
+- [rticles](https://github.com/rstudio/rticles):  custom R Markdown LaTeX formats for journal submissions
+
 ## Youtube Videos
 ### Open data science
 - [Data Science Seminar](https://www.youtube.com/watch?v=HjTLTiAWk1g&feature=youtu.be)(4:40 - 12:20ish)
