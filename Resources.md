@@ -10,11 +10,16 @@
 ## Cheatsheets
 
 - [mardown](https://www.markdownguide.org/cheat-sheet/) - A quick reference 
+- [Latex math formatting guide](http://tug.ctan.org/info/undergradmath/undergradmath.pdf)
+- [github flavored markdown](https://github.github.com/gfm/)
 
 
 ## Packages in R
 
 - [rticles](https://github.com/rstudio/rticles):  custom R Markdown LaTeX formats for journal submissions
+
+## Example code 
+- [Rmarkdown paper generation](https://github.com/NOAA-EDAB/RPath_MSE) - Sean's Rpath MSE paper
 
 ## Youtube Videos
 ### Open data science
