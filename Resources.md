@@ -10,6 +10,7 @@
 ## Cheatsheets
 
 - [mardown](https://www.markdownguide.org/cheat-sheet/) - A quick reference 
+- [mardown cut and paste examples](https://github.com/NOAA-EDAB/seaside/blob/master/markdown/markdownCheatsheet.md)
 - [Latex math formatting guide](http://tug.ctan.org/info/undergradmath/undergradmath.pdf)
 - [github flavored markdown](https://github.github.com/gfm/)
 
