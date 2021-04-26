@@ -13,7 +13,7 @@
 - [mardown cut and paste examples](https://github.com/NOAA-EDAB/seaside/blob/master/markdown/markdownCheatsheet.md)
 - [Latex math formatting guide](http://tug.ctan.org/info/undergradmath/undergradmath.pdf)
 - [github flavored markdown](https://github.github.com/gfm/)
-
+- [All things 508 Compliance](https://docs.google.com/document/d/1JKktOoJVeLnrozslKtHd4LDfM75Iv3slah1bbeAHHUI/edit?ts=6086e94d#)
 
 ## Packages in R
 
