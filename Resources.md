@@ -34,6 +34,13 @@
 - [Using wikis](https://www.youtube.com/watch?v=4B0XNThjO0E)
 - [ghpages](https://pages.github.com/)
 
+### Tips for GitHub 2 factor authentication
+- [Generating a new ssh key to connect to github](https://help.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh) (done once per computer)
+- [Making sure the local repository points to the origin through ssh rather than https](https://help.github.com/en/github/using-git/changing-a-remotes-url#switching-remote-urls-from-https-to-ssh) (done once per repository from that computer)
+
+Alternative for https:
+- [Generate a personal access token to use instead of password](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line)
+
 ### Jira/Kanban
 
 - [What is a Kanban board] (https://www.youtube.com/watch?v=Bcid33tgq8A&t=47s)
