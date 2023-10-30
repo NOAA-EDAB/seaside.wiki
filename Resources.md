@@ -49,7 +49,7 @@ Beginner course:
 
 ### Jira/Kanban
 
-- [What is a Kanban board] (https://www.youtube.com/watch?v=Bcid33tgq8A&t=47s)
+- [What is a Kanban board](https://www.youtube.com/watch?v=Bcid33tgq8A&t=47s)
 - [Brief Jira overview, 4 mins](https://www.youtube.com/watch?v=PQa3NFB_LRg)
 - [Extended Jira overview, 22 mins](https://www.youtube.com/watch?v=TsG3OWTDAFY)
 - [Git integration for Jira, 2.5 mins](https://www.youtube.com/watch?v=X26BPPOiLIg)
