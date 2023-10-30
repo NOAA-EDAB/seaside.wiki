@@ -16,6 +16,10 @@
 Alternative for https:
 - [Generate a personal access token to use instead of password](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line)
 
+Beginner course:
+- [Intro to Git/GitHub, part 1](https://rverse-tutorials.github.io/RWorkflow-NWFSC-2022/week1.html)
+- [Intro to Git/GitHub, part 2](https://rverse-tutorials.github.io/RWorkflow-NWFSC-2022/week2.html)
+
 ## Cheatsheets
 
 - [markdown](https://www.markdownguide.org/cheat-sheet/) - A quick reference 
