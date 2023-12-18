@@ -1,5 +1,3 @@
-# Github
-
 ## Git and Github workflow
 ![](https://ohi-science.org/assets/blog_images/workflow_more_info.jpg)
 
