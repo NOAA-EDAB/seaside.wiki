@@ -4,5 +4,8 @@ Helpful links:
 - [Recording Presentations](https://github.com/NOAA-EDAB/seaside/wiki/Recording-Presenations)
 
 How we work:
+
+- [Git & Github](https://github.com/NOAA-EDAB/seaside/wiki/Git-&-Github)
+
 - [github projects](https://github.com/NOAA-EDAB/seaside/wiki/Projects)
 - [github issues](https://github.com/NOAA-EDAB/seaside/wiki/Issues)
