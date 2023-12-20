@@ -34,6 +34,8 @@ Parameterized Rmarkdowns are the Rmarkdown equivalent of a function replacing a 
 
 tidyverse, apply, map, loops, etc.
 
+[Intro to {purrr}](https://www.rebeccabarter.com/blog/2019-08-19_purrr)
+
 ### Quick tips
 * Avoid using `library()` if possible -- instead, call the package explicitly each time you use it with `::` notation
 * Use pipes instead of nested functions (help page on tidyverse coming soon)
