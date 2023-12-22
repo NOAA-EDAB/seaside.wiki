@@ -20,11 +20,13 @@ R scripts can be made more "readable" by following layout guidelines, such as [t
 
 The {roxygen2} package uses a unique comment structure to format documentation and help files for functions and data. 
 
-#### Follow file structure guidelines
+#### Follow repository structure guidelines
+
+We hope to develop a common repository structure that will help organize code.
 
 ### Make it a function
 
-Most code chunks should be structured into their own function. Although it may feel like more work at the outset, "functionalizing" your code helps you to identify the inputs and outputs that are actually needed and makes it easier to apply the same analyses to similar data in the future. For an in-depth explanation of how and why to turn your scripts into functions, see [this chapter from R for Data Science by Hadley Wickham](https://r4ds.had.co.nz/functions.html). In general, if your analysis is more than ~5 lines of code, it should be a function.
+Most code chunks should be structured into their own function. Although it may feel like more work at the outset, "functionalizing" your code helps you to identify the inputs and outputs that are actually needed and makes it easier to apply the same analyses to similar data in the future. For an in-depth explanation of how and why to turn your scripts into functions, see [this chapter from R for Data Science by Hadley Wickham](https://r4ds.had.co.nz/functions.html). In general, if your analysis is more than ~5 lines of code, or if you are copying and pasting it to different places, it should be a function.
 
 #### Parameterize Rmarkdowns
 
@@ -32,19 +34,21 @@ Parameterized Rmarkdowns are the Rmarkdown equivalent of a function replacing a 
 
 ### Efficient coding
 
-tidyverse, apply, map, loops, etc.
-
-[Intro to {purrr}](https://www.rebeccabarter.com/blog/2019-08-19_purrr)
+Coding is essentially talking to a computer, and there are many ways to get the computer to produce the same outputs. However, some methods are much more convenient and time-saving than others. For a full description with a lot of detail, I highly recommend reading the [R for Data Science book](https://r4ds.hadley.nz/). The short list of tips for efficient coding are: use the tidyverse and tidy data practices as much as possible; make your code iterative using the [tidyverse](https://r4ds.hadley.nz/iteration), [for loops](https://r4ds.hadley.nz/base-r#for-loops), [apply functions](https://r4ds.hadley.nz/base-r#apply-family), and/or [map functions](https://www.rebeccabarter.com/blog/2019-08-19_purrr); and make sure that your code is not redundant.
 
 ### Quick tips
 * Avoid using `library()` if possible -- instead, call the package explicitly each time you use it with `::` notation
-* Use pipes instead of nested functions (help page on tidyverse coming soon)
+* Use [pipes](https://r4ds.hadley.nz/data-transform#sec-the-pipe) instead of nested functions
 * Always include date in filenames to minimize the chances of overwriting previous work
-* Shorten code by using loops --> shorten loops by using apply and map functions (help page coming soon)
-* Use `janitor::clean_names()` to tidy up column names
+* Shorten code by using loops --> shorten loops by using apply and map functions
+* Use `janitor::clean_names()` to tidy up column names after reading in data
+* Include metadata within the dataset itself rather than within file names (for example, "Region" column in the dataset instead of or in addition to adding a region to the filename) 
 
 ## Links
 
 * [Parameterized Rmarkdown, Mike Smith, rstudio::conf(2019)](https://www.youtube.com/watch?v=p55q2szc3I8)
 * [R package book by Hadley Wickham and Jennifer Bryan](https://r-pkgs.org/)
 * [Simple intro to writing an R package by Hilary Parker](https://hilaryparker.com/2014/04/29/writing-an-r-package-from-scratch/)
+* [Tidyverse learning resources landing page](https://www.tidyverse.org/learn/)
+* [R for Data Science book](https://r4ds.hadley.nz/)
+* [Intro to {purrr}](https://www.rebeccabarter.com/blog/2019-08-19_purrr)
