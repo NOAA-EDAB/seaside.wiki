@@ -38,6 +38,7 @@ Alternative for https:
 
 ## Misc
 - [merge or rebase?](https://www.atlassian.com/git/tutorials/merging-vs-rebasing)
+- [GitHub glossary](https://docs.github.com/en/get-started/learning-about-github/github-glossary)
 
 ## Videos
 - [Intro to GitHub](https://www.youtube.com/watch?v=w3jLJU7DT5E)
