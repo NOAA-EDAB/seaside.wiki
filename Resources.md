@@ -42,6 +42,7 @@ FAQ
 ## ERDDAP
 - [Example of an R workflow pulling data from ERDDAP](https://github.com/coastwatch-training/Workshops/blob/main/NMFS-HackHour-Cloud-JupyterHubs/22March2024-R/matchup_satellite_buoy_data.Rmd)
 - [CoastWatch East Coast satellite data catalog](https://eastcoast.coastwatch.noaa.gov/region_ec.php)
+- Search all ERDDAP data at [erddap.com](erddap.com)
 
 ## Youtube Videos
 ### Open data science
