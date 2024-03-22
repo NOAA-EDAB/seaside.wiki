@@ -39,6 +39,9 @@ FAQ
 ## Example code 
 - [Rmarkdown paper generation](https://github.com/NOAA-EDAB/RPath_MSE) - Sean's Rpath MSE paper
 
+## ERDDAP
+- [Example of an R workflow pulling data from ERDDAP](https://github.com/coastwatch-training/Workshops/blob/main/NMFS-HackHour-Cloud-JupyterHubs/22March2024-R/matchup_satellite_buoy_data.Rmd)
+
 ## Youtube Videos
 ### Open data science
 - [Data Science Seminar](https://www.youtube.com/watch?v=HjTLTiAWk1g&feature=youtu.be)(4:40 - 12:20ish)
