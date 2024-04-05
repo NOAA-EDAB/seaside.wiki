@@ -46,6 +46,9 @@ FAQ
 - [CoastWatch East Coast satellite data catalog](https://eastcoast.coastwatch.noaa.gov/region_ec.php)
 - Search all ERDDAP data at [erddap.com](erddap.com)
 
+## Metadata
+Once a project has been published or otherwise finished, the metadata should be recorded in InPort following [the guidelines linked here](https://www.fisheries.noaa.gov/inport/downloads/inport-quickstart-web-v3.pdf).
+
 ## Youtube Videos
 ### Open data science
 - [Data Science Seminar](https://www.youtube.com/watch?v=HjTLTiAWk1g&feature=youtu.be)(4:40 - 12:20ish)
