@@ -18,7 +18,7 @@ R scripts can be made more "readable" by following layout guidelines, such as [t
 
 #### Use R package development guidelines
 
-The {roxygen2} package uses a unique comment structure to format documentation and help files for functions and data. 
+The {roxygen2} package uses a unique comment structure to format documentation and help files for functions and data. Use `sinew::makeOxygen()` to create skeleton roxygen documentation for your functions and data. Use `sink()` and a for loop (or apply or map function) to quickly generate a txt file with skeleton documentation for all your objects.
 
 #### Follow repository structure guidelines
 
