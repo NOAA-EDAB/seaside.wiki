@@ -11,6 +11,7 @@
 
 ### Tips for GitHub 2 factor authentication
 - [Generating a new ssh key to connect to github](https://help.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh) (done once per computer)
+- Hint: On mac OS, to see your .ssh folder while in Finder, press Command+Shift+G, then enter ~/. ssh 
 - [Making sure the local repository points to the origin through ssh rather than https](https://help.github.com/en/github/using-git/changing-a-remotes-url#switching-remote-urls-from-https-to-ssh) (done once per repository from that computer)
 
 Alternative for https:
