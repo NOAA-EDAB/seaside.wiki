@@ -17,9 +17,7 @@
 - [Generating a new ssh key to connect to github](https://help.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh) (done once per computer)
 - Hint: On mac OS, to see your .ssh folder while in Finder, press Command+Shift+G, then enter ~/. ssh 
 - [Making sure the local repository points to the origin through ssh rather than https](https://help.github.com/en/github/using-git/changing-a-remotes-url#switching-remote-urls-from-https-to-ssh) (done once per repository from that computer)
-
-Alternative for https:
-- [Generate a personal access token to use instead of password](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line)
+- Alternative for https: [Generate a personal access token to use instead of password](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line)
 
 ### Committing to github from the container
 - Create a personal access token as described above
