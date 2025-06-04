@@ -7,6 +7,10 @@
 ## OpenScapes 
 - [slides](https://openscapes.github.io/series/index.html#day-in-person)
 
+## NOAA branding
+- [Brand resources](https://github.com/nmfs-opensci/NOAA-NMFS-Brand-Resources/tree/main) (colors and icons)
+- [pkgdown template](https://github.com/nmfs-opensci/pkgdownTemplate)
+
 ## Github
 
 ### Tips for GitHub 2 factor authentication
