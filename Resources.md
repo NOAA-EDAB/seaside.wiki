@@ -21,11 +21,17 @@
 Alternative for https:
 - [Generate a personal access token to use instead of password](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line)
 
-Beginner course:
+### Committing to github from the container
+- Create a personal access token as described above
+- Initiate the commit from the container
+- Enter your github username when prompted
+- When prompted for your password, enter your token instead of your github password
+
+### Beginner course
 - [Intro to Git/GitHub, part 1](https://rverse-tutorials.github.io/RWorkflow-NWFSC-2022/week1.html)
 - [Intro to Git/GitHub, part 2](https://rverse-tutorials.github.io/RWorkflow-NWFSC-2022/week2.html)
 
-FAQ
+### FAQ
 
 - [merge or rebase?](https://www.atlassian.com/git/tutorials/merging-vs-rebasing)
 
