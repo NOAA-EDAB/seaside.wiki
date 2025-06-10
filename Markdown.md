@@ -1,7 +1,6 @@
 
 Markdown is commonly used for writing documentation, README files, and other text-based content. It is widely supported across various platforms, including GitHub, RStudio, and many blogging platforms. It is easy to learn, and once you know a little, you will be able to write documents, create issues and pull request, and participate in discussion on GitHub. It is also the foundation for Rmarkdown and Quarto documents (markdown combined with R code).
 
-- [Markdown Syntax](#markdown-syntax)
 - [Headers](#headers)
   - [smaller size 2 header `<h2>`](#smaller-size-2-header-h2)
     - [even smaller size 3 header `<h3>`](#even-smaller-size-3-header-h3)
@@ -183,7 +182,7 @@ The text "Seasonal anomolies" is considered the title text and will be seen as m
 
 This syntax for this line is equivalent to the following html:
 ```
-<img src="figures/CHL_SEASONAL_ANOMS_2019.png" alt="alt txt" title="Seasonal anomolies">
+<img src="../figures/CHL_SEASONAL_ANOMS_2019.png" alt="alt txt" title="Seasonal anomolies">
 ```
 
 ![alt txt](figures/CHL_SEASONAL_ANOMS_2019.png  "Seasonal anomolies")
@@ -191,7 +190,7 @@ This syntax for this line is equivalent to the following html:
 To make this link clickable we just wrap all of this in square brackets and add a link
 
 ```
-[![alt txt](figures/CHL_SEASONAL_ANOMS_2019.png  "Seasonal anomolies")](https://github.com)
+[![alt txt](../figures/CHL_SEASONAL_ANOMS_2019.png  "Seasonal anomolies")](https://github.com)
 ```
 
 [![alt txt](figures/CHL_SEASONAL_ANOMS_2019.png  "Seasonal anomolies")](https://github.com)
