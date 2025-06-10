@@ -5,7 +5,9 @@ We encourage all members to read the [tidyverse style guide](https://style.tidyv
 
 Best practices for R coding include:
 
-* Automatic styling for Rstudio and/or Positron
+* Automatic formatting for:
+  - Rstudio ([Air](https://posit-dev.github.io/air/editor-rstudio.html)). Requires Rstudio 2024.12.0
+  - Positron ([Air](https://open-vsx.org/extension/posit/air-vscode) extension)
 * Naming things
 * Documenting code
 * Assignment operator
