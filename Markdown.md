@@ -182,7 +182,7 @@ The text "Seasonal anomolies" is considered the title text and will be seen as m
 
 This syntax for this line is equivalent to the following html:
 ```
-<img src="../figures/CHL_SEASONAL_ANOMS_2019.png" alt="alt txt" title="Seasonal anomolies">
+<img src="figures/CHL_SEASONAL_ANOMS_2019.png" alt="alt txt" title="Seasonal anomolies">
 ```
 
 ![alt txt](figures/CHL_SEASONAL_ANOMS_2019.png  "Seasonal anomolies")
@@ -190,7 +190,7 @@ This syntax for this line is equivalent to the following html:
 To make this link clickable we just wrap all of this in square brackets and add a link
 
 ```
-[![alt txt](../figures/CHL_SEASONAL_ANOMS_2019.png  "Seasonal anomolies")](https://github.com)
+[![alt txt](figures/CHL_SEASONAL_ANOMS_2019.png  "Seasonal anomolies")](https://github.com)
 ```
 
 [![alt txt](figures/CHL_SEASONAL_ANOMS_2019.png  "Seasonal anomolies")](https://github.com)
