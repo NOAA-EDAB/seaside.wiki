@@ -219,7 +219,9 @@ Linking to an image on the web uses exacly the same format. Just substitute the 
 We have already used these in the above document. We encompass chunks of code between "fences" These fences are a sequence of 3 back ticks.
 
 ````
+```
 For more help in R type ?dplyr
+```
 ````
 
 produces:
