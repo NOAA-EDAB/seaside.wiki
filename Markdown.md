@@ -113,14 +113,15 @@ There are two types of lists, ordered and unordered lists. Unordered lists will 
 ```
 produces:
 
-* item 1
-* item 2
-    + sub item
-    + another sub item
-    - another
-    * last item
-* item 3
-
+>
+> * item 1
+> * item 2
+>     + sub item
+>     + another sub item
+>     - another
+>     * last item
+> * item 3
+>
 ## Ordered lists
 
 Uses numbers in consecutive order. Either type list numbers or use `1.`  for all list items 
@@ -139,9 +140,11 @@ or
 
 produces this: 
 
-1. item 1
-2. item 2
-3. item 3
+>
+>1. item 1
+>2. item 2
+>3. item 3
+>
 
 # Block quotes
 
@@ -166,9 +169,11 @@ Link to [Block quotes](#block-quotes) chapter
 ```
 produces: 
 
-Link to [Emphasis](#emphasis) chapter
-
-Link to [Block quotes](#block-quotes) chapter
+>
+>Link to [Emphasis](#emphasis) chapter
+>
+>Link to [Block quotes](#block-quotes) chapter
+>
 
 Try clicking on the links!
 Note: blank spaces in header titles need to replaced with a hyphens, (\-), when linked to.
@@ -222,16 +227,20 @@ For more help in R type ?dplyr
 
 produces:
 
-```
-For more help in R type ?dplyr
-```
+>
+>```
+>For more help in R type ?dplyr
+>```
+>
 
 We can also use inline code using a single back tick.
 
 A package i like in R is called \`dplyr\`
 produces:
 
-A package i like in R is called `dplyr`
+>
+>A package i like in R is called `dplyr`
+>
 
 # Strikethroughs
 
@@ -242,7 +251,9 @@ I ~~dont~~ like ice cream
 ```
 produces:
 
-I ~~dont~~ like ice cream
+>
+>I ~~dont~~ like ice cream
+>
 
 # Math equations
 
@@ -255,7 +266,7 @@ The variable $X$ is Normally distributes with mean $\mu$ and stanard deviation $
 ```
 produces:
 
-The variable $X$ is Normally distributes with mean $\mu$ and stanard deviation $\sigma$.
+>The variable $X$ is Normally distributes with mean $\mu$ and stanard deviation $\sigma$.
 
 ## Centered block
 
@@ -283,10 +294,12 @@ Tables can be added using the pipe, ( | ),   symbol to separate columns.
 ```
 produces:
 
-|name|occupation|dob|
-|---|:---:|---|
-|jim|chef|1988-02-22|
-|bob|comedian|1966-05-01|
+>
+>|name|occupation|dob|
+>|---|:---:|---|
+>|jim|chef|1988-02-22|
+>|bob|comedian|1966-05-01|
+>
 
 The use of colons in the spearator line justifies text to the left, right, or centered (as shown above in the middle column)
 
@@ -297,10 +310,13 @@ The use of colons in the spearator line justifies text to the left, right, or ce
 - [x] checkbox item
 - [ ] open box
 ```
+produces:
 
-- [x] checkbox item
-- [ ] open box
- 
+>
+>- [x] checkbox item
+>- [ ] open box
+>
+
 # Bibliographies
 
 Using bib files are not part of markdown but extensions in Visual studio code can help with that. They can also be linked to when editing in Rmarkdown.
