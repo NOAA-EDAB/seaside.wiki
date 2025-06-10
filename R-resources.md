@@ -14,7 +14,7 @@ There are many great references for learning R, from beginner to advanced levels
 
 - [**Introducting GitHub: A Non-Technical Guide**](https://www.academia.edu/33132691/Introducing_GitHub) by Peter Bell and Brent Beer: A beginner-friendly introduction to GitHub, covering the basics of version control and collaboration.
 
-- **Happy Git and GitHub for the useR**: A free online book by Jenny Bryan, covering the basics of Git and GitHub for R users, available at [Happy Git and GitHub](https://happygitwithr.com/).
+- [**Happy Git and GitHub for the useR**](https://happygitwithr.com/): A free online book by Jenny Bryan, covering the basics of Git and GitHub for R users.
 
 
 ## R Packages
@@ -25,7 +25,7 @@ There are many great references for learning R, from beginner to advanced levels
 
 - [**reprex**](https://reprex.tidyverse.org/): A package for creating reproducible examples in R, making it easier to share code and data with others.
 
-- [**devtools**](https://devtools.tidyverse.org/): A package that provides functions to make package development easier, including functions for testing, building, and documenting packages.
+- [**devtools**](https://devtools.r-lib.org/): A package that provides functions to make package development easier, including functions for testing, building, and documenting packages.
 
 - [**usethis**](https://usethis.r-lib.org/): A package that provides functions to streamline package development, including functions for setting up package structure, managing dependencies, and creating documentation.
 
@@ -35,13 +35,11 @@ There are many great references for learning R, from beginner to advanced levels
 
 - [**pkgdown**](https://pkgdown.r-lib.org/): A package for creating websites for R packages, making it easy to share documentation and examples.
 
-- [**shiny**](https://shiny.rstudio.com/): A package for building interactive web applications in R, allowing you to create dynamic visualizations and user interfaces.
-
 - [**knitr**](https://yihui.org/knitr/): A package for dynamic report generation in R, allowing you to combine R code and output with narrative text in a single document.
 
 - [**rmarkdown**](https://rmarkdown.rstudio.com/): A package for creating dynamic documents, presentations, and reports in R, using a simple markup language.
 
-- [**sinew**](https://github.com/yonicd/sinew): A package for generating roxygen2 skeletons populated with information scraped from the function script.
+- [**sinew**](https://yonicd.github.io/sinew/): A package for generating roxygen2 skeletons populated with information scraped from the function script.
 
 - [**here**](https://here.r-lib.org/): A package for managing file paths in R projects, making it easier to work with relative paths and project directories.
 
@@ -50,8 +48,6 @@ There are many great references for learning R, from beginner to advanced levels
 ### Data Manipulation and Visualization
 
 - [**httr**](https://httr.r-lib.org/): A package for working with HTTP in R, providing functions for making API requests and handling web data.
-
-- [**jsonlite**](https://jsonlite.r-lib.org/): A package for working with JSON data in R, providing functions for parsing and generating JSON.
 
 - [**xml2**](https://xml2.r-lib.org/): A package for working with XML data in R, providing functions for parsing and generating XML documents.
 
@@ -71,9 +67,9 @@ There are many great references for learning R, from beginner to advanced levels
 
 - [**stocksmart**](https://noaa-edab.github.io/stocksmart/): A data package of all Federally managed stocks in the United States, providing individual stock reference points, and time series data on Catch, Abundance, Recruitment, and Fishing mortality.
 
-- [**comlandr**](https://github.com/NOAA-EDAB/comlandr): A package for working with commercial landings data in R, providing functions for accessing and manipulating commercial fisheries data from the NOAA Fisheries database.
+- [**comlandr**](https://noaa-edab.github.io/comlandr/): A package for working with commercial landings data in R, providing functions for accessing and manipulating commercial fisheries data from the NOAA Fisheries database.
 
-- [**survdat**](https://github.com/NOAA-EDAB/survdat): A package for working with survey data in R, providing functions for accessing and manipulating survey data from the NOAA Fisheries database.
+- [**survdat**](https://noaa-edab.github.io/survdat/): A package for working with survey data in R, providing functions for accessing and manipulating survey data from the NOAA Fisheries database.
 
 - [**Rpath**](https://noaa-edab.github.io/Rpath/): A package implementing the ecosystem model Ecopath with Ecosim
 
