@@ -1,8 +1,6 @@
 ## Publications
 - [Our path to better science in less time](https://www.nature.com/articles/s41559-017-0160)
 - [Git minimum for effective project development](https://jtway.co/how-do-we-git-it-in-jetthoughts-a002b4dba223)
-- [Advanced R](http://adv-r.had.co.nz/) - Hadley Wickham
-- [R for Data Science](https://r4ds.had.co.nz/) - Hadley Wickham
 
 ## OpenScapes 
 - [slides](https://openscapes.github.io/series/index.html#day-in-person)
@@ -41,19 +39,10 @@
 - [github flavored markdown](https://github.github.com/gfm/)
 - [All things 508 Compliance](https://docs.google.com/document/d/1JKktOoJVeLnrozslKtHd4LDfM75Iv3slah1bbeAHHUI/edit?ts=6086e94d#)
 
-## Packages in R
-
-- [rticles](https://github.com/rstudio/rticles):  custom R Markdown LaTeX formats for journal submissions
 
 ## Example code 
 - [Rmarkdown paper generation](https://github.com/NOAA-EDAB/RPath_MSE) - Sean's Rpath MSE paper
 
-## ERDDAP
-- [Introduction to ERDDAP](https://coastwatch.pfeg.noaa.gov/projects/erddap/)
-- [Example of an R workflow pulling data from ERDDAP](https://github.com/coastwatch-training/Workshops/blob/main/NMFS-HackHour-Cloud-JupyterHubs/22March2024-R/matchup_satellite_buoy_data.Rmd)
-- [R Exercises for extracting data from ERDDAP](https://coastwatch.pfeg.noaa.gov/projects/r/index.html#noaa-coastwatchoceanwatch-program)
-- [CoastWatch East Coast satellite data catalog](https://eastcoast.coastwatch.noaa.gov/region_ec.php)
-- Search all ERDDAP data at [erddap.com](erddap.com)
 
 ## Metadata
 Once a project has been published or otherwise finished, the metadata should be recorded in InPort following [the guidelines linked here](https://www.fisheries.noaa.gov/inport/downloads/inport-quickstart-web-v3.pdf).
