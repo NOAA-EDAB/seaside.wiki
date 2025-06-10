@@ -1,1 +1,0 @@
-Discuss as a group how we would like to facilitate the use of issues in our project management workflows. Record our thoughts here.
