@@ -76,11 +76,13 @@ Make a word ***bold and italic***
 ```
 produces this: 
 
-Make a word *italic*
-
-Make a word **bold**
-
-Make a word ***bold and italic***
+>
+>Make a word *italic*
+>
+>Make a word **bold**
+>
+>Make a word ***bold and italic***
+>
 
 # Escape special characters
 
@@ -91,7 +93,7 @@ If you want to use characters like \* , \_ , \!, \+ etc in your code then you ne
 ```
 prduces this:
 
-\* , \_ , \!, \+ 
+> \* , \_ , \!, \+ 
 
 
 # Lists
