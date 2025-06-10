@@ -1,1 +1,0 @@
-Discuss how we incorporate github projects into our workflows.
