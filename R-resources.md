@@ -75,3 +75,8 @@ There are many great references for learning R, from beginner to advanced levels
 
 - [**tinyvast**](https://vast-lib.github.io/tinyVAST/): A package for working with the VAST (Vector Autoregressive Spatio-Temporal) model in R, providing functions for fitting and predicting spatial and temporal patterns in ecological data.
 
+## R package development
+
+### Importing, suggesting, or depending on a remote package
+
+If the name of the package differs from the name of the repository, the entry under `Remotes:` in the `DESCRIPTION` should specify both the package name and the remote, e.g.: `EDABUtilities=NEFSC/READ_EDAB_Utilities`
